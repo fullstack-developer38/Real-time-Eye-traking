@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+pyvenv.cfg
+.venv/
+venv/
+env/
+Scripts/
+Lib/
+Include/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Media (uncomment if you don't want to commit large video files)
+# *.mp4
